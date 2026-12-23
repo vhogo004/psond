@@ -49,9 +49,9 @@ Na etapa seguinte, definem-se os hiperparâmetros que governam o comportamento d
 ## 4. Controles da Simulação, Câmera e Inspeção
 Durante a execução tridimensional, o usuário pode controlar o fluxo do algoritmo e navegar pelo cenário:
 
-* **Controles de Execução:** Utilize os botões da barra superior/inferior para **Iniciar**, **Pausar/Retomar**, **Avançar Passo a Passo** (iteração única), **Reiniciar** ou **Encerrar** a simulação.
-* **Navegação da Câmera:** Botão direito do mouse + arrastar para rotacionar, teclas `W`/`A`/`S`/`D`/ESPAÇO/'E'/SHIFT ESQUERDO/'Q' para movimentação livre, 'F' para focar em uma partícula e acompanhá-la, <kbd>←</kbd> e <kbd>→</kbd>  para selecionar nova partícula, `Scroll` para zoom e alternância entre câmera livre e orbital.
-* **Painéis Laterais de Monitoramento:** O painel lateral esquerdo exibe a iteração atual, a melhor posição global (*gBest*) e o menor *fitness* encontrado. Ao clicar sobre qualquer partícula na cena, o painel direito exibe suas coordenadas atuais, velocidade e melhor histórico individual (*pBest*).
+* **Controles de Execução:** Utilize os botões da barra lateral para **Pausar/Retomar** a simulação, e os botões do menu de pausa **Reiniciar** ou **Encerrar** a simulação.
+* **Navegação da Câmera:** Botão direito do mouse + arrastar para rotacionar, teclas `W`/`A`/`S`/`D`/ESPAÇO/'E'/SHIFT ESQUERDO/'Q' para movimentação livre, 'F' para focar em uma partícula e acompanhá-la, <kbd>←</kbd> e <kbd>→</kbd>  para selecionar nova partícula e `Scroll` para zoom.
+* **Painéis Laterais de Monitoramento:** O painel lateral direito exibe a iteração atual, a melhor posição global (*gBest*) e o menor *fitness* encontrado. Ao clicar sobre qualquer partícula na cena, o painel também exibe suas coordenadas atuais, velocidade e melhor histórico individual (*pBest*).
 
 ---
 
